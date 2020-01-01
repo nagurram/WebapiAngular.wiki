@@ -4,7 +4,7 @@ This is my practice project.
 
 Technologies used:
 
-Asp.Net Web api  2.0
-Angular 8
-MS SQL server
-EF 6
+Asp.Net Web api  2.0 \n
+Angular 8 \n
+MS SQL server \n
+EF 6 \n
